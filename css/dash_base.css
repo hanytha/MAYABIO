@@ -1,0 +1,105 @@
+:root {
+    --verde-principal: #00a859;
+    --verde-oscuro: #006f3c;
+    --verde-claro: #e8f7ef;
+    --azul-profesional: #1e293b;
+    --azul-accento: #3498db;
+    --blanco-suave: #f8fafc;
+    --gris-medio: #64748b;
+    --gris-claro: #f1f5f9;
+    --radio: 16px;
+    --sombra: 0 4px 20px rgba(0, 0, 0, 0.08);
+    --sombra-fuerte: 0 15px 50px rgba(0, 0, 0, 0.12);
+    --transicion: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    --amarillo-maya: #ffc20e;
+    --gris-borde-dash: #e5e7eb;
+    --gris-hover-dash: #f9fafb;
+    --fondo-card-dash: #ffffff;
+        
+    --fuente-titulos: 'Montserrat', sans-serif;
+    --fuente-texto: 'Open Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-texto);
+    background-color: var(--blanco-suave);
+    color: var(--azul-profesional);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--azul-profesional);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transicion);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.dashboard-contenedor {
+    display: flex;
+    min-height: 100vh;
+}
+
+.oculto {
+    display: none !important;
+}
+
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(5px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.seccion-activa {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--verde-claro);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gris-medio);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--verde-principal);
+}

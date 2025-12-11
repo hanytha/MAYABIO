@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAYA.bio - Sistema de Certificación</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+        
+    <link rel="stylesheet" href="css/dash_base.css">
+    <link rel="stylesheet" href="css/dash_layout.css">
+    <link rel="stylesheet" href="css/dash_components.css">
+    <link rel="stylesheet" href="css/dash_sections.css">
+    <link rel="stylesheet" href="css/dash_responsive.css">
+</head>
+<body>
+    <div class="dashboard-contenedor">        
+        <aside class="navegacion-lateral">
+            <div class="logo-contenedor">
+                <div class="logo">
+                    <div class="logo-icono">M</div>
+                    <div class="logo-texto">MAYA<span class="bio">.BIO</span></div>
+                </div>
+            </div>
+            <ul class="menu-navegacion">
+                <li class="item-navegacion">
+                    <a href="#" class="enlace-navegacion activo" data-seccion="dashboard">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="item-navegacion">
+                    <a href="#" class="enlace-navegacion" data-seccion="solicitudes">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Solicitudes</span>
+                    </a>
+                </li>
+                <li class="item-navegacion">
+                    <a href="#" class="enlace-navegacion" data-seccion="clientes">
+                        <i class="fas fa-users"></i>
+                        <span>Clientes</span>
+                    </a>
+                </li>
+                <li class="item-navegacion">
+                    <a href="#" class="enlace-navegacion" data-seccion="catalogo-servicios">
+                        <i class="fas fa-clipboard-list"></i>
+                        <span>Catálogo de Servicios</span>
+                    </a>
+                </li>
+                <li class="item-navegacion">
+                    <a href="#" class="enlace-navegacion" data-seccion="documentacion">
+                        <i class="fas fa-folder-open"></i>
+                        <span>Documentación</span>
+                    </a>
+                </li>
+                <li class="item-navegacion">
+                    <a href="#" class="enlace-navegacion" data-seccion="usuarios">
+                        <i class="fas fa-user-cog"></i>
+                        <span>Usuarios</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+        
+        <main class="contenido-principal">
+            
+            <div class="barra-superior">
+                <h1 class="titulo-pagina">Sistema de <span>Certificación Agroecológica</span></h1>
+                <div class="info-usuario">
+                    <div class="avatar-usuario">A</div>
+                    <div class="detalles-usuario">
+                        <div class="nombre-usuario">ADMINISTRADOR</div>
+                        <div class="rol-usuario">Usuario Administrador • <span id="fecha-actual">28/11/2025</span></div>
+                    </div>
+
+                    <div class="acciones-usuario">
+                        <button class="btn-accion-usuario configuracion" id="btn-configuracion" title="Configuración">
+                            <i class="fas fa-cog"></i>
+                        </button>
+                        <button class="btn-accion-usuario" id="btn-cerrar-sesion" title="Cerrar Sesión">
+                            <i class="fas fa-sign-out-alt"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            
+            <div id="contenedor-secciones">
+                <!-- se cargaan desde js -->
+            </div>
+            
+
+            
+            <footer class="pie-pagina-maya">
+                <div class="logo-pie">MAYA<span class="bio">.BIO</span></div>
+                <p>Copyright © 2025 - Calidad y Honestidad Certificada</p>
+                <p>MAYA.bio - Certificación Agroecológica</p>
+            </footer>
+        </main>
+    </div>
+
+    <div class="modal-configuracion" id="modal-configuracion">
+        <div class="modal-contenido">
+            <div class="modal-encabezado">
+                <h3 class="modal-titulo">Configuración del Sistema</h3>
+                <button class="modal-cerrar" id="modal-cerrar">&times;</button>
+            </div>
+            <div class="modal-cuerpo">                
+                <div class="opcion-configuracion">
+                    <span class="etiqueta-configuracion">Modo oscuro</span>
+                    <label class="interruptor">
+                        <input type="checkbox">
+                        <span class="interruptor-deslizante"></span>
+                    </label>
+                </div>
+                <div class="opcion-configuracion">
+                    <span class="etiqueta-configuracion">Idioma</span>
+                    <select class="control-formulario" style="width: auto; padding: 6px 10px; font-size: 14px;">
+                        <option>Español</option>
+                        <option>English</option>
+                    </select>
+                </div>
+                
+                <div class="contenedor-botones" style="margin-top: 20px; padding-top: 15px;">
+                    <button class="btn-maya btn-maya-primario" id="guardar-configuracion">
+                        <i class="fas fa-save"></i> Guardar Cambios
+                    </button>
+                    <button class="btn-maya btn-maya-secundario" id="cancelar-configuracion">
+                        Cancelar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/dash.js"></script>
+</body>
+</html>

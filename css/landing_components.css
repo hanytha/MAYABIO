@@ -1,0 +1,279 @@
+.boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 28px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: 50px;
+    transition: var(--transicion);
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+}
+
+.boton-primario {
+    background: linear-gradient(135deg, var(--verde-principal), var(--verde-oscuro));
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 168, 89, 0.2);
+}
+
+.boton-primario:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 168, 89, 0.3);
+    color: white;
+}
+
+.boton-secundario {
+    background: white;
+    color: var(--azul-profesional);
+    border: 2px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.boton-secundario:hover {
+    border-color: var(--verde-principal);
+    color: var(--verde-principal);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.boton.grande {
+    padding: 16px 32px;
+    font-size: 1.1rem;
+}
+
+.boton.pequeno {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+
+.boton-alcance {
+    background: linear-gradient(135deg, var(--verde-principal), var(--verde-oscuro));
+    color: white;
+    border-radius: 8px;
+    padding: 12px 20px;
+    width: 100%;
+    margin-top: auto;
+}
+
+
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0, 168, 89, 0.1);
+    color: var(--verde-principal);
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid rgba(0, 168, 89, 0.2);
+}
+.tarjeta-servicio {
+    background: white;
+    border-radius: var(--radio);
+    padding: 40px 30px;
+    box-shadow: var(--sombra);
+    transition: var(--transicion);
+    border: 1px solid transparent;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--sombra-fuerte);
+    border-color: var(--verde-claro);
+}
+
+
+.tarjeta-servicio:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--verde-principal), var(--azul-accento));
+}
+
+.tarjeta-alcance {
+    background: white;
+    border-radius: var(--radio);
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: var(--transicion);
+    border: 1px solid rgba(42,125,62,0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+
+.tarjeta-alcance.expandida {
+    height: auto;
+    box-shadow: 0 15px 35px rgba(42,125,62,0.15);
+}
+
+.tarjeta-capacitacion {
+    background: white;
+    border-radius: var(--radio);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: var(--transicion);
+    border: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+.tarjeta-capacitacion:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--sombra-fuerte);
+}
+
+
+
+
+.icono-servicio {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--verde-claro), rgba(0, 168, 89, 0.15));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    color: var(--verde-principal);
+    font-size: 2rem;
+}
+
+.icono-grande {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--verde-claro), rgba(0, 168, 89, 0.15));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    color: var(--verde-principal);
+    font-size: 2.5rem;
+}
+
+.icono-caracteristica {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    background: linear-gradient(135deg, var(--verde-claro), rgba(0, 168, 89, 0.15));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--verde-principal);
+    font-size: 1.3rem;
+}
+
+
+
+.campo {
+    margin-bottom: 0;
+}
+
+.etiqueta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--azul-profesional);
+    font-size: 0.95rem;
+}
+
+.etiqueta i {
+    color: var(--verde-principal);
+    font-size: 1.1rem;
+}
+
+.input,
+.select,
+.textarea {
+    width: 100%;
+    padding: 16px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    transition: var(--transicion);
+    background: white;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    outline: none;
+    border-color: var(--verde-principal);
+    box-shadow: 0 0 0 4px rgba(0, 168, 89, 0.1);
+}
+
+.input::placeholder {
+    color: #94a3b8;
+}
+
+.select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2300a859' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 20px center;
+    background-size: 16px;
+    padding-right: 50px;
+}
+
+.textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+
+
+.banner-llamado {
+    width: 100%;
+    background: linear-gradient(135deg, 
+        rgba(0, 168, 89, 0.1) 0%, 
+        rgba(0, 111, 60, 0.15) 25%, 
+        rgba(0, 168, 89, 0.08) 50%, 
+        rgba(0, 111, 60, 0.12) 75%, 
+        rgba(0, 168, 89, 0.1) 100%);
+    position: relative;
+    overflow: hidden;
+    margin: 40px 0;
+    padding: 60px 0;
+    border-top: 1px solid rgba(0, 168, 89, 0.2);
+    border-bottom: 1px solid rgba(0, 168, 89, 0.2);
+}
+
+.banner-contenido {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.banner-texto {
+    flex: 1;
+    text-align: left;
+}
+
+.banner-acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 280px;
+}

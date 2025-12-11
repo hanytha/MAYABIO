@@ -1,0 +1,327 @@
+@media (max-width: 1200px) {
+    .navegacion-lateral {
+        width: 70px;
+    }
+    
+    .contenido-principal {
+        margin-left: 70px;
+    }
+    
+    .logo-texto, .enlace-navegacion span {
+        display: none;
+    }
+    
+    .logo {
+        justify-content: center;
+    }
+    
+    .enlace-navegacion {
+        justify-content: center;
+        padding: 12px;
+        margin: 0 5px;
+    }
+    
+    .enlace-navegacion i {
+        margin-right: 0;
+        font-size: 18px;
+    }
+    
+    .enlace-navegacion.activo::before {
+        height: 35px;
+    }
+    
+    .grid-catalogo-servicios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .buscador-maya {
+        width: 240px;
+    }
+}
+
+@media (max-width: 992px) {
+    .grid-estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .encabezado-seccion {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .buscador-maya {
+        width: 100%;
+    }
+    
+    .fila-formulario {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .grupo-formulario {
+        min-width: 100%;
+    }
+    
+    .controles-registros {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-contenedor {
+        flex-direction: column;
+    }
+    
+    .navegacion-lateral {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 15px 0;
+    }
+    
+    .contenido-principal {
+        margin-left: 0;
+        padding: 20px;
+    }
+    
+    .menu-navegacion {
+        display: flex;
+        overflow-x: auto;
+        padding: 0 15px;
+    }
+    
+    .item-navegacion {
+        flex-shrink: 0;
+        margin-bottom: 0;
+        margin-right: 5px;
+    }
+    
+    .enlace-navegacion span {
+        display: block;
+        font-size: 12px;
+    }
+    
+    .enlace-navegacion {
+        flex-direction: column;
+        padding: 10px 12px;
+        font-size: 11px;
+        min-width: 80px;
+    }
+    
+    .enlace-navegacion i {
+        margin-right: 0;
+        margin-bottom: 4px;
+        font-size: 16px;
+    }
+    
+    .enlace-navegacion.activo::before {
+        width: 100%;
+        height: 3px;
+        top: auto;
+        bottom: 0;
+        transform: none;
+        border-radius: 3px 3px 0 0;
+    }
+    
+    .barra-superior {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .info-usuario {
+        width: 100%;
+        justify-content: space-between;
+        padding: 10px 15px;
+    }
+    
+    .grid-estadisticas {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-catalogo-servicios {
+        grid-template-columns: 1fr;
+    }
+    
+    .contenedor-botones {
+        flex-direction: column;
+    }
+    
+    .tarjeta-estadistica {
+        min-height: 130px;
+    }
+    
+    .valor-estadistica {
+        font-size: 24px;
+    }
+    
+    .tarjeta-contenido {
+        padding: 18px;
+    }
+    
+    .formulario-cliente {
+        padding: 20px;
+    }
+    
+    .titulo-pagina {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .valor-estadistica {
+        font-size: 24px;
+    }
+    
+    .contenido-principal {
+        padding: 15px;
+    }
+    
+    .tarjeta-contenido {
+        padding: 15px;
+    }
+    
+    .formulario-cliente {
+        padding: 15px;
+    }
+    
+    .titulo-pagina {
+        font-size: 20px;
+    }
+    
+    .titulo-seccion {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenido-principal {
+        padding: 15px;
+    }
+    
+    .tarjeta-estadistica {
+        padding: 15px;
+    }
+    
+    .valor-estadistica {
+        font-size: 22px;
+    }
+    
+    .btn-maya-primario {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+    
+    .titulo-formulario {
+        font-size: 18px;
+    }
+    
+    .contenedor-filtros {
+        flex-direction: column;
+    }
+    
+    .contenedor-filtros .btn-maya-secundario {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .modal-contenido {
+        width: 95%;
+        margin: 10px;
+    }
+}
+
+@media (max-width: 360px) {
+    .contenido-principal {
+        padding: 10px;
+    }
+    
+    .info-usuario {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .detalles-usuario {
+        text-align: center;
+    }
+    
+    .acciones-usuario {
+        margin-left: 0;
+        padding-left: 0;
+        border-left: none;
+        border-top: 1px solid var(--gris-borde-dash);
+        padding-top: 10px;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .valor-estadistica {
+        font-size: 20px;
+    }
+    
+    .titulo-pagina {
+        font-size: 18px;
+    }
+}
+
+
+@media (max-height: 600px) {
+    .navegacion-lateral {
+        overflow-y: auto;
+        padding-bottom: 10px;
+    }
+    
+    .logo-contenedor {
+        padding-bottom: 15px;
+        margin-bottom: 10px;
+    }
+    
+    .item-navegacion {
+        margin-bottom: 3px;
+    }
+    
+    .enlace-navegacion {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+    
+    .tarjeta-estadistica {
+        min-height: 120px;
+        padding: 15px;
+    }
+    
+    .valor-estadistica {
+        font-size: 22px;
+    }
+}
+
+
+@media print {
+    .navegacion-lateral,
+    .barra-superior,
+    .acciones-usuario,
+    .btn-maya,
+    .botones-accion,
+    .pie-pagina-maya {
+        display: none !important;
+    }
+    
+    .contenido-principal {
+        margin-left: 0;
+        padding: 0;
+    }
+    
+    .tarjeta-contenido {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+    
+    .tabla-maya {
+        min-width: auto;
+    }
+}
